@@ -17,7 +17,8 @@
 
 
 ## Edit Food Truck Form
-<img width="597" alt="Screen Shot 2022-03-16 at 2 28 37 PM" src="https://user-images.githubusercontent.com/90011287/158685056-878f373a-77a3-4a6d-adcf-12d42d204aed.png">
+<img width="600" alt="Screen Shot 2022-03-16 at 2 30 54 PM" src="https://user-images.githubusercontent.com/90011287/158685447-ce79d1fd-5bd2-4fcd-aae3-d67503e6bee6.png">
+
 
 
 ## New Review Form
