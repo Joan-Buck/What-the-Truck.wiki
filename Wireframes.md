@@ -13,10 +13,12 @@
 <img width="371" alt="Screen Shot 2022-03-14 at 9 07 04 PM" src="https://user-images.githubusercontent.com/90011287/158298066-109bd963-248e-4a13-98e5-9639df034a15.png">
 
 ## New Food Truck Form
-<img width="614" alt="Screen Shot 2022-03-14 at 9 07 44 PM" src="https://user-images.githubusercontent.com/90011287/158298154-d6994274-34e1-4bb9-9cb1-4b2d3357e30e.png">
+<img width="680" alt="Screen Shot 2022-03-16 at 2 28 00 PM" src="https://user-images.githubusercontent.com/90011287/158684996-100e2e0d-aff3-4bbf-9be6-71d7ab9212c9.png">
+
 
 ## Edit Food Truck Form
-<img width="573" alt="Screen Shot 2022-03-14 at 9 08 40 PM" src="https://user-images.githubusercontent.com/90011287/158298269-1d86dd23-9b02-4db1-82a5-941b13f92d4a.png">
+<img width="597" alt="Screen Shot 2022-03-16 at 2 28 37 PM" src="https://user-images.githubusercontent.com/90011287/158685056-878f373a-77a3-4a6d-adcf-12d42d204aed.png">
+
 
 ## New Review Form
 <img width="701" alt="Screen Shot 2022-03-14 at 9 09 29 PM" src="https://user-images.githubusercontent.com/90011287/158298459-95a2b50f-003c-4be3-8bd5-4801bd87328c.png">
