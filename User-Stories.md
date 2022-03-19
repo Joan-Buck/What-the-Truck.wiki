@@ -43,12 +43,12 @@ _**Acceptance Criteria**_
 
 - [ ] A logged in user can view all food trucks and interact with each of them to view the food truck detail page.
 - [ ] Each user has a my food trucks page that shows all food trucks they own.  
-- [ ] A Create food truck button on the my food trucks page opens a modal to create a new food truck page.
+- [ ] The create food truck button on the my food trucks page opens a modal to create a new food truck page.
 - [ ] Each food truck has a detail page with all details about the food truck. 
 - [ ] The food truck detail page has an edit food truck button if the current user owns that food truck.
 - [ ] The edit food truck button opens a modal (pre-populated with the current details) for an owner to be able to edit the page details.
 - [ ] The food truck detail page has a delete food truck button if the current user owns that food truck.
-- [ ] The delete food truck button deletes the food truck from the site.
+- [ ] The delete food truck button deletes the food truck from the site and redirects the user to the my food trucks page.
 
 
 ## Reviews
