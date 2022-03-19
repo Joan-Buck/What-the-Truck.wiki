@@ -1,7 +1,8 @@
 [Wireframes](https://balsamiq.cloud/sy39wy6/pskwq4j)
 
 ## Splash Page
-<img width="659" alt="Screen Shot 2022-03-15 at 8 46 12 AM" src="https://user-images.githubusercontent.com/90011287/158403927-12d8bed7-4b2b-4b0a-b405-7271376e6b17.png">
+<img width="676" alt="Screen Shot 2022-03-19 at 2 50 41 PM" src="https://user-images.githubusercontent.com/90011287/159137981-f97ba2fc-06f4-4eba-aa33-1f842f7c98fa.png">
+
 
 ## Food Trucks Page
 <img width="401" alt="Screen Shot 2022-03-14 at 9 02 14 PM" src="https://user-images.githubusercontent.com/90011287/158297890-7d410ae3-3780-45f3-b57d-9b4b2ee5daf4.png">
