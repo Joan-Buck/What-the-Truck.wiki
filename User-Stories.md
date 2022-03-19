@@ -30,7 +30,7 @@ _**Acceptance Criteria**_
 
 ## Food Trucks
 
-* As a logged out user, I want to be able to view a preview of the site (list of some food trucks as a teaser to the site).
+* As a logged out user, I want to be able to view a preview of the site (photo of food truck and brief text description).
 
 _**Acceptance Criteria**_
 
