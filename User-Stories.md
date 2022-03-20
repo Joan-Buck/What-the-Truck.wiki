@@ -6,42 +6,42 @@
 
 _**Acceptance Criteria**_
 
-- [ ] There should be a modal pop up that shows the sign up form.
-- [ ] The form modal should have a fields for email, password, confirm password, first name, last name, and username.
-- [ ] When the continue button is clicked the modal should close and should be redirected to splash page.
+- [ ] There should be a page that shows the sign up form.
+- [ ] The form should have a fields for email, username, first name, last name, password, and confirm password,.
+- [ ] When the sign up button is clicked the user should be redirected to splash page.
 
 ### Login
 
-* As an unauthorized user, I want to be able to sign into my account, so that I can access the site's functionality specific to my account.
+* As an unauthorized user, I want to be able to log into my account, so that I can access the site's functionality specific to my account.
 
 _**Acceptance Criteria**_
 
 - [ ] There should be a modal pop up that shows the login form.
 - [ ] The form modal should have fields for email and password.
-- [ ] When the login button is clicked the modal should close and should be redirected to splash page.
+- [ ] When the login button is clicked the modal should close and the user should be redirected to splash page.
 
 ### Demo user
 
-* As an unregistered user and unauthorized user, I would like to be able to sign in as a demo user, so that I can explore the site's functionality without signing up
+* As an unregistered user and unauthorized user, I would like to be able to log in as a demo user, so that I can explore the site's functionality without signing up.
 
 _**Acceptance Criteria**_
 
-- [ ] A demo user login button is clearly visible on both the sign-up and login modals & navbar.
+- [ ] A demo user login button is clearly visible on the navbar, login modal, and sign up page.
 
 ## Food Trucks
 
-* As a logged out user, I want to be able to view a preview of the site (photo of food truck and brief text description).
+* As a logged out user, I want to be able to view a preview of the site on the splash page.
 
 _**Acceptance Criteria**_
 
-- [ ] The splash page renders a selection of 3-5 food trucks, but no details other than the name & image.
+- [ ] The splash page renders a picture of a food truck along with a brief text description enticing the user to explore the food trucks listed on the site.
 - [ ] A user must log in to see any details or additional functionality of the site.
 
 * As a signed in user, I want to be able to create, read, edit, and delete food truck pages.
 
 _**Acceptance Criteria**_
 
-- [ ] A logged in user can view all food trucks and interact with each of them to view the food truck detail page.
+- [ ] A logged in user can view a list of all food trucks featured on the site and interact with each of them to view the food truck detail page.
 - [ ] Each user has a my food trucks page that shows all food trucks they own.  
 - [ ] The create food truck button on the my food trucks page opens a modal to create a new food truck page.
 - [ ] Each food truck has a detail page with all details about the food truck. 
